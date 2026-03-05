@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+}
+html{
+    font-size: 24px;
+}
+body{
+    background: #f3f3f3;
+    font-family: Poppins, 'Noto Sans KR', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    margin: 40px;
+}
+
+.card-list {
+    background: #ffffff;
+    font-size: 0.7rem;
+    max-width: 600px;
+    padding: 20px 18px;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+.content {
+    display: none;
+}
+
+.content.active {
+    display: block;
+}
+
+.tab.active {
+    background: black;
+    color: white;
+  }
+
+.dec {
+    display: none;
+}
+
+.dec.show {
+    display: block;
+}
